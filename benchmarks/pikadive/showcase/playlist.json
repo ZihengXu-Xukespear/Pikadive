@@ -1,0 +1,371 @@
+[
+  {
+    "number": "01",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/after.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.17,
+        "zh": "七只杯子，盯住左边第二只。",
+        "en": "Seven cups. Watch the second from the left."
+      },
+      {
+        "s": 3.24,
+        "zh": "四秒内，杯子连续交换十二次。",
+        "en": "Twelve swaps in just four seconds."
+      },
+      {
+        "s": 8.25,
+        "zh": "左起第四只，猜对了！",
+        "en": "Fourth from the left. Got it!"
+      }
+    ],
+    "round": 9,
+    "cut": 1.04,
+    "poster": 4.43
+  },
+  {
+    "number": "02",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_tracking_L3.json",
+    "replay": true,
+    "narration": [],
+    "poster": 28.12
+  },
+  {
+    "number": "03",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/rollback.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.27,
+        "zh": "小球藏在左起第四只杯子里。",
+        "en": "The ball is under the fourth cup."
+      },
+      {
+        "s": 3.48,
+        "zh": "五只杯子，连续换位七次。",
+        "en": "Five cups change places seven times."
+      },
+      {
+        "s": 9.13,
+        "zh": "又回到了第四只！",
+        "en": "Back to the fourth cup!"
+      }
+    ],
+    "round": 6,
+    "cut": 0,
+    "poster": 4.43
+  },
+  {
+    "number": "04",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "fresh4/meta.json",
+    "replay": false,
+    "narration": [],
+    "poster": 32.27,
+    "live": true
+  },
+  {
+    "number": "05",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/rollback.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.27,
+        "zh": "看好第三只杯子下面的小球。",
+        "en": "Watch the ball under the third cup."
+      },
+      {
+        "s": 3.42,
+        "zh": "四只杯子，交叉换位五次。",
+        "en": "Four cups cross over five times."
+      },
+      {
+        "s": 8.9,
+        "zh": "在最左边，找到了！",
+        "en": "There it is, on the far left!"
+      }
+    ],
+    "round": 3,
+    "cut": 1.04,
+    "poster": 4.43
+  },
+  {
+    "number": "06",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_before_L2.json",
+    "replay": true,
+    "narration": [],
+    "poster": 18.1
+  },
+  {
+    "number": "07",
+    "slug": "Penguin",
+    "code": "A2",
+    "title": "画路救企鹅",
+    "english": "Draw a Way Home",
+    "metadata": "penguin/level5/timing.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 0.3,
+        "zh": "第一座桥，顺着鱼群画一道弧线。",
+        "en": "Curve the first bridge along the fish."
+      },
+      {
+        "s": 4.27,
+        "zh": "冰锥要落下了，先画一块挡板。",
+        "en": "An icicle is falling. Draw a shield."
+      },
+      {
+        "s": 8.65,
+        "zh": "走过的桥可以擦掉，回收墨水。",
+        "en": "Erase the old bridge to recover ink."
+      },
+      {
+        "s": 12.46,
+        "zh": "把桥接到对面的浮台。",
+        "en": "Connect the bridge to the next platform."
+      },
+      {
+        "s": 15.84,
+        "zh": "当心上方，第二根冰锥来了。",
+        "en": "Look up. Here comes another icicle."
+      },
+      {
+        "s": 19.82,
+        "zh": "刚挡住一根，又来一根！",
+        "en": "One blocked, one more on the way!"
+      },
+      {
+        "s": 23.16,
+        "zh": "画好最后一段，向终点出发。",
+        "en": "Finish the last bridge and head home."
+      },
+      {
+        "s": 27.16,
+        "zh": "十五条鱼，全部收齐。",
+        "en": "All fifteen fish collected."
+      },
+      {
+        "s": 30.64,
+        "zh": "安全到家，三次落冰全挡住了。",
+        "en": "Home safe. All three icicles blocked."
+      }
+    ],
+    "poster": 18.31
+  },
+  {
+    "number": "08",
+    "slug": "Postcards",
+    "code": "B1",
+    "title": "就这张！",
+    "english": "That One!",
+    "metadata": "postcards/that.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 4.01,
+        "zh": "开口时是第二张，再往后数两张。",
+        "en": "Start at photo two and count two ahead."
+      },
+      {
+        "s": 8.39,
+        "zh": "蓝色帆船，选对了。",
+        "en": "The blue sailboat. Correct."
+      },
+      {
+        "s": 15.27,
+        "zh": "从第五张回退两张。",
+        "en": "Count back two from the fifth."
+      },
+      {
+        "s": 17.97,
+        "zh": "第二次也找对了。",
+        "en": "Another match."
+      },
+      {
+        "s": 23.12,
+        "zh": "按最后的要求，选上一张。",
+        "en": "Follow the correction. Pick the previous one."
+      },
+      {
+        "s": 26.7,
+        "zh": "三轮全部选对。",
+        "en": "Three out of three."
+      }
+    ],
+    "poster": 7.71
+  },
+  {
+    "number": "09",
+    "slug": "Print",
+    "code": "C1",
+    "title": "我没叫你停！",
+    "english": "Not You!",
+    "metadata": "stop/stop_assisted_L4.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 26.03,
+        "zh": "及时停机，零误印。",
+        "en": "Stopped. No extra prints."
+      }
+    ],
+    "poster": 9.98
+  },
+  {
+    "number": "10",
+    "slug": "Penguin",
+    "code": "A2",
+    "title": "画路救企鹅",
+    "english": "Draw a Way Home",
+    "metadata": "penguin/level4/timing.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 0.37,
+        "zh": "先搭一座桥，越过第一道冰缝。",
+        "en": "Draw a bridge across the first gap."
+      },
+      {
+        "s": 5.48,
+        "zh": "沿着弧线，正好收下三条鱼。",
+        "en": "The curve leads to three fish."
+      },
+      {
+        "s": 8.69,
+        "zh": "第二座桥要跨得更远。",
+        "en": "The second bridge reaches farther."
+      },
+      {
+        "s": 11.68,
+        "zh": "冰锥要掉下来了，画一道挡板。",
+        "en": "An icicle is falling. Draw a shield."
+      },
+      {
+        "s": 15.66,
+        "zh": "又一处落冰，护住企鹅上方。",
+        "en": "Another icicle. Cover the penguin."
+      },
+      {
+        "s": 19.79,
+        "zh": "最后一段，墨水还够用。",
+        "en": "Just enough ink for the last crossing."
+      },
+      {
+        "s": 23.39,
+        "zh": "十二条鱼，一条都没落下。",
+        "en": "All twelve fish collected."
+      },
+      {
+        "s": 26.67,
+        "zh": "安全到家，全程没有落水。",
+        "en": "Home safe without a single splash."
+      }
+    ],
+    "poster": 13.9
+  },
+  {
+    "number": "11",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_before_L1.json",
+    "replay": true,
+    "narration": [],
+    "poster": 6.1
+  },
+  {
+    "number": "12",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/results.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.19,
+        "zh": "这次从最右边的杯子开始。",
+        "en": "Start with the cup on the far right."
+      },
+      {
+        "s": 3.47,
+        "zh": "记住方向，跟完五次换位。",
+        "en": "Follow all five swaps."
+      },
+      {
+        "s": 8.52,
+        "zh": "第四只，回到了起点。",
+        "en": "Cup four. Back where it started."
+      }
+    ],
+    "round": 4,
+    "cut": 0,
+    "poster": 4.69
+  },
+  {
+    "number": "13",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/rollback.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.45,
+        "zh": "三只杯子，小球藏在左边。",
+        "en": "Three cups. The ball starts on the left."
+      },
+      {
+        "s": 4.17,
+        "zh": "跟着这只杯子换位三次。",
+        "en": "Track the cup through three swaps."
+      },
+      {
+        "s": 8.55,
+        "zh": "选中间这只，找到了！",
+        "en": "The middle one. There it is!"
+      }
+    ],
+    "round": 1,
+    "cut": 0,
+    "poster": 4.69
+  },
+  {
+    "number": "14",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_tracking_L2.json",
+    "replay": true,
+    "narration": [],
+    "poster": 35.34
+  }
+]

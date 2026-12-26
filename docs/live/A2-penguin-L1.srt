@@ -1,0 +1,35 @@
+﻿1
+00:00:00,253 --> 00:00:03,781
+企鹅要回家，先看前方的冰面。
+The penguin needs a path home across the ice.
+
+2
+00:00:08,603 --> 00:00:12,060
+搭好第一座桥，企鹅继续走。
+The first bridge is in place. On it goes.
+
+3
+00:00:13,153 --> 00:00:16,727
+再接上下一段，留意前面的水面。
+Connect the next stretch and watch the water.
+
+4
+00:00:18,153 --> 00:00:21,670
+企鹅落水一次，接着补桥。
+It splashes once. Build the next bridges.
+
+5
+00:00:23,653 --> 00:00:27,165
+桥已画好，企鹅继续向右。
+The bridges are drawn. The penguin moves right.
+
+6
+00:00:28,453 --> 00:00:32,088
+冰屋出现了，企鹅继续朝终点走。
+The igloo comes into view as it heads home.
+
+7
+00:00:36,753 --> 00:00:38,703
+企鹅安全到家。
+Home safe at last.
+

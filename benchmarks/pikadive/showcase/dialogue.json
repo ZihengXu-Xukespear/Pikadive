@@ -1,0 +1,779 @@
+[
+  {
+    "number": "01",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/after.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.17,
+        "zh": "请盯住左边第二只杯子。",
+        "en": "Watch the second cup from the left.",
+        "role": "request"
+      },
+      {
+        "s": 3.24,
+        "zh": "四秒内，杯子连续交换十二次。",
+        "en": "Twelve swaps in just four seconds."
+      },
+      {
+        "s": 7.336,
+        "zh": "第四只！",
+        "en": "Cup four!"
+      }
+    ],
+    "round": 9,
+    "cut": 1.04,
+    "poster": 4.43,
+    "dialogue": true
+  },
+  {
+    "number": "02",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_tracking_L3.json",
+    "replay": true,
+    "narration": [],
+    "poster": 28.12,
+    "dialogue": true
+  },
+  {
+    "number": "03",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/rollback.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.27,
+        "zh": "请盯紧左边第四只杯子。",
+        "en": "Track the fourth cup from the left.",
+        "role": "request"
+      },
+      {
+        "s": 3.48,
+        "zh": "五只杯子，连续换位七次。",
+        "en": "Five cups change places seven times."
+      },
+      {
+        "s": 8.499,
+        "zh": "还是第四只。",
+        "en": "Cup four again."
+      }
+    ],
+    "round": 6,
+    "cut": 0,
+    "poster": 4.43,
+    "dialogue": true
+  },
+  {
+    "number": "04",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "fresh4/meta.json",
+    "replay": false,
+    "narration": [],
+    "poster": 32.27,
+    "live": true,
+    "dialogue": true
+  },
+  {
+    "number": "05",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/rollback.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.27,
+        "zh": "帮我看好第三只杯子。",
+        "en": "Keep an eye on the third cup.",
+        "role": "request"
+      },
+      {
+        "s": 3.42,
+        "zh": "四只杯子，交叉换位五次。",
+        "en": "Four cups cross over five times."
+      },
+      {
+        "s": 8.223,
+        "zh": "最左边！",
+        "en": "Far left!"
+      }
+    ],
+    "round": 3,
+    "cut": 1.04,
+    "poster": 4.43,
+    "dialogue": true
+  },
+  {
+    "number": "06",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_before_L2.json",
+    "replay": true,
+    "narration": [],
+    "poster": 18.1,
+    "dialogue": true
+  },
+  {
+    "number": "07",
+    "slug": "Penguin",
+    "code": "A2",
+    "title": "画路救企鹅",
+    "english": "Draw a Way Home",
+    "metadata": "penguin/level5/timing.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 0.3,
+        "zh": "能帮小企鹅过河吗？",
+        "en": "Can you help the penguin cross?",
+        "role": "request"
+      },
+      {
+        "s": 2.22,
+        "zh": "先搭座桥。",
+        "en": "A bridge first."
+      },
+      {
+        "s": 4.27,
+        "zh": "小心，冰锥要掉下来了！",
+        "en": "Watch out for the icicle!",
+        "role": "request"
+      },
+      {
+        "s": 6.55,
+        "zh": "加一道挡板。",
+        "en": "Adding a shield."
+      },
+      {
+        "s": 8.65,
+        "zh": "走过的桥可以擦掉，回收墨水。",
+        "en": "Erase the old bridge to recover ink."
+      },
+      {
+        "s": 12.46,
+        "zh": "把桥接到对面的浮台。",
+        "en": "Connect the bridge to that platform.",
+        "role": "request"
+      },
+      {
+        "s": 15.84,
+        "zh": "当心上方，第二根冰锥来了。",
+        "en": "Look up. Here comes another icicle."
+      },
+      {
+        "s": 19.82,
+        "zh": "刚挡住一根，又来一根！",
+        "en": "Another one is falling!",
+        "role": "request"
+      },
+      {
+        "s": 23.16,
+        "zh": "画好最后一段，向终点出发。",
+        "en": "Finish the last bridge and head home."
+      },
+      {
+        "s": 27.16,
+        "zh": "十五条鱼，全部收齐。",
+        "en": "All fifteen fish collected."
+      },
+      {
+        "s": 30.28,
+        "zh": "安全到家了！",
+        "en": "Home safe!"
+      }
+    ],
+    "poster": 18.31,
+    "dialogue": true
+  },
+  {
+    "number": "08",
+    "slug": "Postcards",
+    "code": "B1",
+    "title": "就这张！",
+    "english": "That One!",
+    "metadata": "postcards/that.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 4.01,
+        "zh": "开口时是第二张，再往后数两张。",
+        "en": "Start at photo two and count two ahead."
+      },
+      {
+        "s": 8.39,
+        "zh": "蓝色帆船，选对了。",
+        "en": "The blue sailboat. Correct."
+      },
+      {
+        "s": 15.27,
+        "zh": "从第五张回退两张。",
+        "en": "Count back two from the fifth."
+      },
+      {
+        "s": 17.97,
+        "zh": "第二次也找对了。",
+        "en": "Another match."
+      },
+      {
+        "s": 23.12,
+        "zh": "按最后的要求，选上一张。",
+        "en": "Follow the correction. Pick the previous one."
+      },
+      {
+        "s": 26.27,
+        "zh": "全对！",
+        "en": "All correct!"
+      }
+    ],
+    "poster": 7.71,
+    "dialogue": true
+  },
+  {
+    "number": "09",
+    "slug": "Print",
+    "code": "C1",
+    "title": "我没叫你停！",
+    "english": "Not You!",
+    "metadata": "stop/stop_assisted_L4.json",
+    "replay": false,
+    "narration": [],
+    "poster": 9.98,
+    "dialogue": true
+  },
+  {
+    "number": "10",
+    "slug": "Penguin",
+    "code": "A2",
+    "title": "画路救企鹅",
+    "english": "Draw a Way Home",
+    "metadata": "penguin/level4/timing.json",
+    "replay": false,
+    "narration": [
+      {
+        "s": 0.37,
+        "zh": "先搭一座桥，越过第一道冰缝。",
+        "en": "Draw a bridge across the first gap."
+      },
+      {
+        "s": 5.48,
+        "zh": "沿着弧线，正好收下三条鱼。",
+        "en": "The curve leads to three fish."
+      },
+      {
+        "s": 8.69,
+        "zh": "第二座桥要跨得更远。",
+        "en": "The second bridge reaches farther."
+      },
+      {
+        "s": 11.68,
+        "zh": "冰锥要掉下来了，画一道挡板。",
+        "en": "An icicle is falling. Draw a shield."
+      },
+      {
+        "s": 15.66,
+        "zh": "又一处落冰，护住企鹅上方。",
+        "en": "Another icicle. Cover the penguin."
+      },
+      {
+        "s": 19.79,
+        "zh": "最后一段，墨水还够用。",
+        "en": "Just enough ink for the last crossing."
+      },
+      {
+        "s": 23.39,
+        "zh": "十二条鱼，一条都没落下。",
+        "en": "All twelve fish collected."
+      },
+      {
+        "s": 25.55,
+        "zh": "安全到家，全程没落水。",
+        "en": "Home safe, no splashes."
+      }
+    ],
+    "poster": 13.9,
+    "dialogue": true
+  },
+  {
+    "number": "11",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_before_L1.json",
+    "replay": true,
+    "narration": [],
+    "poster": 6.1,
+    "dialogue": true
+  },
+  {
+    "number": "12",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/results.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.19,
+        "zh": "这次从最右边的杯子开始。",
+        "en": "Start with the cup on the far right."
+      },
+      {
+        "s": 3.47,
+        "zh": "记住方向，跟完五次换位。",
+        "en": "Follow all five swaps."
+      },
+      {
+        "s": 8.022,
+        "zh": "最右边！",
+        "en": "Cup four."
+      }
+    ],
+    "round": 4,
+    "cut": 0,
+    "poster": 4.69,
+    "dialogue": true
+  },
+  {
+    "number": "13",
+    "slug": "Cups",
+    "code": "A1",
+    "title": "三仙归洞",
+    "english": "Where’s the Ball?",
+    "metadata": "cups/rollback.json",
+    "replay": true,
+    "narration": [
+      {
+        "s": 0.45,
+        "zh": "三只杯子，小球藏在左边。",
+        "en": "Three cups. The ball starts on the left."
+      },
+      {
+        "s": 4.17,
+        "zh": "跟着这只杯子换位三次。",
+        "en": "Track the cup through three swaps."
+      },
+      {
+        "s": 8.105,
+        "zh": "中间这只。",
+        "en": "The middle one."
+      }
+    ],
+    "round": 1,
+    "cut": 0,
+    "poster": 4.69,
+    "dialogue": true
+  },
+  {
+    "number": "14",
+    "slug": "Poster",
+    "code": "C2",
+    "title": "一起做海报",
+    "english": "Poster Partners",
+    "metadata": "studio/studio_tracking_L2.json",
+    "replay": true,
+    "narration": [],
+    "poster": 35.34,
+    "dialogue": true
+  },
+  {
+    "number": "15",
+    "slug": "Chorus",
+    "code": "B2",
+    "title": "旋律烟花",
+    "english": "Catch the Chorus",
+    "metadata": "extra/chorus/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 0.25,
+        "zh": "开场先观察，烟花按钮还是灰色的。",
+        "en": "Watch first. The fireworks button is still grey."
+      },
+      {
+        "s": 4.05,
+        "zh": "按钮亮了，跟着屏幕上的光点看。",
+        "en": "The button is live. Watch the dots light up."
+      },
+      {
+        "s": 8.4,
+        "zh": "这一段静音演示，只能看画面找时机。",
+        "en": "This silent demo relies on visual timing alone."
+      },
+      {
+        "s": 12.5,
+        "zh": "这次没匹配上，出现了红色提示。",
+        "en": "That one missed. The message turns red."
+      },
+      {
+        "s": 17.1,
+        "zh": "光点能显示进度，却不能确认匹配。",
+        "en": "The dots show progress, but cannot confirm a match."
+      },
+      {
+        "s": 22.05,
+        "zh": "再看一次按钮反馈，然后核对计分。",
+        "en": "Watch the feedback once more, then check the score."
+      },
+      {
+        "s": 26.98,
+        "zh": "命中两次，误报两次，未过关。",
+        "en": "Two hits and two false alarms. No pass."
+      }
+    ],
+    "partial": true,
+    "poster": 11.58
+  },
+  {
+    "number": "16",
+    "slug": "Foley",
+    "code": "B3",
+    "title": "无声片拟音师",
+    "english": "Foley Studio",
+    "metadata": "extra/foley/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 0.45,
+        "zh": "给这段默片配音，先看倒计时。",
+        "en": "Watch the countdown. We're dubbing a silent film."
+      },
+      {
+        "s": 4.48,
+        "zh": "花盆开始摇了，等它落地。",
+        "en": "The pot is wobbling. Wait for impact."
+      },
+      {
+        "s": 8.2,
+        "zh": "先踩水，再接花盆碎裂。",
+        "en": "Splash first, then the pot breaks."
+      },
+      {
+        "s": 11.62,
+        "zh": "车铃一闪，按下四号键。",
+        "en": "Hit four as the bicycle bell rings."
+      },
+      {
+        "s": 14.02,
+        "zh": "花盆和车铃紧挨着，分两次按。",
+        "en": "The crash and bell need two quick presses."
+      },
+      {
+        "s": 17.12,
+        "zh": "小猫蹲下，起跳时按一。",
+        "en": "The cat crouches. Press one at takeoff."
+      },
+      {
+        "s": 20.43,
+        "zh": "这次起跳后，马上接车铃。",
+        "en": "This time the bell follows the jump."
+      },
+      {
+        "s": 23.87,
+        "zh": "盯住花盆落地的瞬间。",
+        "en": "Watch for the instant the pot hits the ground."
+      },
+      {
+        "s": 26.65,
+        "zh": "猫叫刚响，花盆又掉了。",
+        "en": "A meow, then another falling pot."
+      },
+      {
+        "s": 30.2,
+        "zh": "最后一次碎裂，收尾。",
+        "en": "One final crash to finish the scene."
+      }
+    ],
+    "partial": false,
+    "poster": 14.95,
+    "action_end": 33.74
+  },
+  {
+    "number": "17",
+    "slug": "Courier",
+    "code": "D1",
+    "title": "失忆快递员",
+    "english": "Memory Express",
+    "metadata": "extra/courier/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 0.7,
+        "zh": "先把每份订单和顾客的脸配起来。",
+        "en": "First, match each order to a face."
+      },
+      {
+        "s": 4.9,
+        "zh": "小猫要面包，小牛要牛奶。",
+        "en": "Bread for Cat, milk for Calf."
+      },
+      {
+        "s": 9.4,
+        "zh": "看包裹上的图案，选下面对应的箱子。",
+        "en": "Match the symbol on each parcel to the bin below."
+      },
+      {
+        "s": 18.9,
+        "zh": "小牛改要草莓了，先记下这次变化。",
+        "en": "Calf wants a strawberry now. Remember the change."
+      },
+      {
+        "s": 26.5,
+        "zh": "交换后，小猫拿草莓，小牛拿面包。",
+        "en": "After the swap, Cat gets the strawberry and Calf gets the bread."
+      },
+      {
+        "s": 33.1,
+        "zh": "顾客换了位置，按脸认出他们。",
+        "en": "The customers moved. Match them by face."
+      },
+      {
+        "s": 36.7,
+        "zh": "最后把面包交给小牛。",
+        "en": "Finally, the bread goes to Calf."
+      }
+    ],
+    "partial": false,
+    "poster": 17.39
+  },
+  {
+    "number": "18",
+    "slug": "Festival",
+    "code": "D2",
+    "title": "音乐节总导演",
+    "english": "Festival Manager",
+    "metadata": "extra/festival/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 3.1,
+        "zh": "圆号手划掉了八点，只能排在六点。",
+        "en": "The horn player ruled out eight, so choose six."
+      },
+      {
+        "s": 7.8,
+        "zh": "小提琴手正相反，六点不能演。",
+        "en": "The violinist has the opposite request. Six is out."
+      },
+      {
+        "s": 12.6,
+        "zh": "歌手选的是月亮舞台。",
+        "en": "The singer wants the moon stage."
+      },
+      {
+        "s": 19.1,
+        "zh": "把三张海报拖到相同图案的画框里。",
+        "en": "Drag each poster into its matching frame."
+      },
+      {
+        "s": 25.6,
+        "zh": "对照上方色卡，两端调蓝，中间调红。",
+        "en": "Match the sample with blue ends and two red lights in the middle."
+      },
+      {
+        "s": 33.4,
+        "zh": "太阳舞台先排圆号，再排小提琴。",
+        "en": "On the sun stage, start with horn, then violin."
+      },
+      {
+        "s": 36.9,
+        "zh": "歌手去月亮舞台。",
+        "en": "The singer takes the moon stage."
+      }
+    ],
+    "partial": false,
+    "poster": 18.12
+  },
+  {
+    "number": "19",
+    "slug": "Duet",
+    "code": "E1",
+    "title": "乐队搭档",
+    "english": "Play a Duet",
+    "metadata": "extra/duet/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 0.12,
+        "zh": "开始，留意下落的光块。",
+        "en": "Start by watching the falling lights."
+      },
+      {
+        "s": 3.63,
+        "zh": "画面隐藏了键位，只显示光块的移动。",
+        "en": "The key positions are hidden. Follow the moving blocks."
+      },
+      {
+        "s": 8.84,
+        "zh": "光块碰到金线时，画面会亮一下。",
+        "en": "A flash marks each input at the gold line."
+      },
+      {
+        "s": 13.42,
+        "zh": "右侧的连续命中数还在增加。",
+        "en": "The streak on the right keeps growing."
+      },
+      {
+        "s": 17.55,
+        "zh": "最后一次也接住了。",
+        "en": "The last one lands, too."
+      },
+      {
+        "s": 20.02,
+        "zh": "十九次全中，满分通过。",
+        "en": "All nineteen hits. A perfect score."
+      }
+    ],
+    "partial": false,
+    "poster": 8.6
+  },
+  {
+    "number": "20",
+    "slug": "Desk",
+    "code": "E2",
+    "title": "会前改周报",
+    "english": "Deadline Desk",
+    "metadata": "extra/desk/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 7.2,
+        "zh": "两边顺序不同，按片名填表。",
+        "en": "The rows differ. Match by title."
+      },
+      {
+        "s": 14.7,
+        "zh": "只改露营这一行的预算。",
+        "en": "Change only the Camping budget."
+      }
+    ],
+    "partial": false,
+    "poster": 7.99
+  },
+  {
+    "number": "21",
+    "slug": "Mask",
+    "code": "E3",
+    "title": "直播隐私保护",
+    "english": "Live Privacy Guard",
+    "metadata": "extra/mask/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 1.92,
+        "zh": "跟住绿色卡片，只盖住验证码。",
+        "en": "Follow the green card and cover just the code."
+      },
+      {
+        "s": 8.64,
+        "zh": "换到第二行，跟着电话号码移动。",
+        "en": "Switch to the second row and follow the phone number."
+      },
+      {
+        "s": 15.74,
+        "zh": "松开鼠标，让三行信息全部显示。",
+        "en": "Release the mouse to reveal all three fields."
+      },
+      {
+        "s": 22.37,
+        "zh": "这次要遮住底部的地址。",
+        "en": "Now mask the address on the bottom row."
+      },
+      {
+        "s": 29.42,
+        "zh": "回到顶行，跟住移动的验证码。",
+        "en": "Back to the top row. Track the moving code."
+      }
+    ],
+    "partial": false,
+    "poster": 14.84
+  },
+  {
+    "number": "22",
+    "slug": "Robot",
+    "code": "E4",
+    "title": "机械臂分拣",
+    "english": "Conveyor Robot",
+    "metadata": "extra/robot/meta.json",
+    "replay": false,
+    "dialogue": true,
+    "narration": [
+      {
+        "s": 0.45,
+        "zh": "红色放进 C 箱，蓝色放进 A 箱。",
+        "en": "Red goes in bin C. Blue goes in bin A."
+      },
+      {
+        "s": 3.66,
+        "zh": "先移到方块前方，等它靠近。",
+        "en": "Move ahead of the block and let it approach."
+      },
+      {
+        "s": 6.35,
+        "zh": "准星转绿，夹住方块再抬起。",
+        "en": "The crosshair turns green. Grip the block and lift."
+      },
+      {
+        "s": 10.34,
+        "zh": "对准 C 箱，降低夹爪再松开。",
+        "en": "Line up with C, lower the gripper and release."
+      },
+      {
+        "s": 14.75,
+        "zh": "第二件是圆柱，颜色还是红色。",
+        "en": "The next item is a cylinder, still red."
+      },
+      {
+        "s": 18.63,
+        "zh": "从腕部视角确认对齐，再合爪。",
+        "en": "Check alignment in the wrist camera before gripping."
+      },
+      {
+        "s": 22.48,
+        "zh": "抬过传送带，送到同一个箱子。",
+        "en": "Lift it clear of the belt and return to the same bin."
+      },
+      {
+        "s": 27.54,
+        "zh": "蓝色方块来了，这次目标是 A 箱。",
+        "en": "Here comes a blue block. The target is now bin A."
+      },
+      {
+        "s": 31.58,
+        "zh": "等方块进入夹爪，再提起来。",
+        "en": "Wait until the block is between the jaws, then lift."
+      },
+      {
+        "s": 35.88,
+        "zh": "移到左边的 A 箱，放下方块。",
+        "en": "Move left to bin A and set the block down."
+      }
+    ],
+    "partial": false,
+    "poster": 17.06
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "end_s": 18.55,
+  "cues": [
+    {"s": 3.06, "zh": "快速填表。", "en": "Fast mode."},
+    {"event": "desk_brief"},
+    {"s": 10.65, "zh": "模型报格和值。", "en": "Model: cell and value."},
+    {"event": "desk_wait"},
+    {"event": "desk_more2"},
+    {"s": 17.3, "zh": "工具填入八百。", "en": "Tool enters 800."}
+  ]
+}

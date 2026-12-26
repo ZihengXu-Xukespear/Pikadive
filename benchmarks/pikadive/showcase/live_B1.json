@@ -1,0 +1,15 @@
+{
+  "end_s": 52.15,
+  "cues": [
+    {"s": 2.45, "zh": "语音起点锁定上一帧。", "en": "Pin the prior frame at speech onset."},
+    {"event": "that_pick", "occurrence": 0},
+    {"s": 6.3, "zh": "画面继续轮换，模型参考固定帧。", "en": "The photos keep changing. The model has the pinned frame."},
+    {"s": 12.7, "zh": "对照粉色城市，选上排中间。", "en": "Match the pink city to the top middle."},
+    {"event": "that_look"},
+    {"s": 25.4, "zh": "第二轮记住紫色帆船。", "en": "For round two, remember the purple sailboat."},
+    {"s": 32.0, "zh": "选中上排左侧。", "en": "The matching photo is at the top left."},
+    {"event": "that_pick", "occurrence": 1},
+    {"s": 40.2, "zh": "第三轮留意橙色灯塔。", "en": "In round three, look for the orange lighthouse."},
+    {"s": 47.7, "zh": "灯塔在下排右侧，模型选中它。", "en": "The lighthouse is bottom right. The model selects it."}
+  ]
+}

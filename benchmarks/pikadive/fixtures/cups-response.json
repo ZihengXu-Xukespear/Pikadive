@@ -1,0 +1,112 @@
+{
+  "mode": "ladder",
+  "seedBase": "A1-official-v1",
+  "score": 117,
+  "version": "A1-cups v1.1",
+  "game": "A1-cups",
+  "player": {
+    "type": "agent"
+  },
+  "env": {
+    "viewport": [
+      1280,
+      800
+    ]
+  },
+  "summary": {
+    "flags": [],
+    "medianRtMs": 6542.5
+  },
+  "rounds": [
+    {
+      "rtMs": 11555,
+      "outcome": "correct",
+      "correct": true,
+      "points": 47,
+      "level": 1,
+      "flags": [],
+      "idx": 0
+    },
+    {
+      "rtMs": 11489,
+      "outcome": "wrong",
+      "correct": false,
+      "points": 0,
+      "level": 1,
+      "flags": [],
+      "idx": 1
+    },
+    {
+      "rtMs": 1788,
+      "outcome": "wrong",
+      "correct": false,
+      "points": 0,
+      "level": 2,
+      "flags": [],
+      "idx": 2
+    },
+    {
+      "rtMs": 1530,
+      "outcome": "correct",
+      "correct": true,
+      "points": 70,
+      "level": 2,
+      "flags": [],
+      "idx": 3
+    },
+    {
+      "rtMs": null,
+      "outcome": "timeout",
+      "correct": false,
+      "points": 0,
+      "level": 3,
+      "flags": [],
+      "idx": 4
+    },
+    {
+      "rtMs": null,
+      "outcome": "timeout",
+      "correct": false,
+      "points": 0,
+      "level": 3,
+      "flags": [],
+      "idx": 5
+    },
+    {
+      "rtMs": null,
+      "outcome": "timeout",
+      "correct": false,
+      "points": 0,
+      "level": 4,
+      "flags": [],
+      "idx": 6
+    },
+    {
+      "rtMs": null,
+      "outcome": "timeout",
+      "correct": false,
+      "points": 0,
+      "level": 4,
+      "flags": [],
+      "idx": 7
+    },
+    {
+      "rtMs": null,
+      "outcome": "timeout",
+      "correct": false,
+      "points": 0,
+      "level": 5,
+      "flags": [],
+      "idx": 8
+    },
+    {
+      "rtMs": null,
+      "outcome": "timeout",
+      "correct": false,
+      "points": 0,
+      "level": 5,
+      "flags": [],
+      "idx": 9
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="168" viewBox="0 0 360 168">
+  <title>Pikadive • resting desktop mascot</title>
+  <g id="back" stroke="#39221C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#FFDB2C" d="M242 125 L273 97 L258 70 L297 57 L288 25 L352 5 L343 57 L310 66 L321 86 L283 99 L298 117 L259 141 Z"/>
+    <path fill="#FFAD20" stroke="none" d="M352 10 L341 55 L307 65 L319 85 L280 98 L296 117 L269 126 L286 116 L271 94 L310 81 L299 60 L335 48 Z"/>
+    <path fill="#985035" d="M239 121 L271 99 L277 112 L283 108 L290 120 L266 139 L252 139 Z"/>
+    <path fill="#FFF4A0" stroke="none" d="M292 27 L344 11 L315 26 L294 32 Z"/>
+    <path fill="#FFD832" d="M153 136 C151 92 189 67 222 73 C248 74 267 80 278 105 C284 117 281 128 273 137 C246 150 204 147 153 136 Z"/>
+    <path fill="#F3A020" stroke="none" d="M156 132 C185 119 181 86 214 76 C213 115 243 138 276 119 Q279 137 255 141 L191 143 Z"/>
+    <path fill="#8F4D2C" stroke="none" d="M215 74 Q227 83 222 97 Q224 100 229 95 Q237 84 232 76 Z M241 77 Q252 84 249 99 Q260 96 257 85 Z"/>
+    <path fill="#FFD430" d="M251 136 Q256 121 272 123 Q292 110 303 122 Q312 137 291 142 Q272 145 254 143"/>
+    <path fill="none" stroke-width="3.5" d="M303 127 Q295 125 291 129 M303 134 Q296 132 293 136"/>
+  </g>
+  <g id="face" stroke="#39221C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#FFDB2D" d="M72 90 C36 72 13 38 7 13 Q6 7 14 10 Q69 25 101 66 Z"/>
+    <path fill="#39221C" stroke="none" d="M9 11 Q18 40 31 53 Q36 35 52 28 Q32 15 9 11"/>
+    <path fill="#FAAD20" stroke="none" d="M34 53 Q55 76 76 81 L78 69 Q55 65 34 53"/>
+    <path fill="#FFDB2D" d="M151 58 Q190 19 251 12 C260 11 261 14 256 21 Q224 65 183 79 Z"/>
+    <path fill="#39221C" stroke="none" d="M207 24 Q235 13 258 14 Q245 34 226 49 Q224 35 207 24"/>
+    <path fill="#F6A11B" stroke="none" d="M176 62 Q200 64 225 48 Q214 64 185 76 Z"/>
+    <path fill="#FFDB2D" d="M69 65 Q84 45 114 45 Q147 41 173 57 Q193 69 195 95 C215 136 171 149 124 148 C80 151 38 145 49 108 Q53 100 54 91 Q55 76 69 65 Z"/>
+    <path fill="#FFDB2D" stroke="none" d="M62 75 L54 59 L75 55 L83 64 Z M161 57 L179 46 L191 62 L181 73 Z"/>
+    <path fill="#F4A51C" stroke="none" d="M51 111 C51 143 102 138 119 138 C159 138 192 130 195 101 C210 139 172 148 122 145 Q40 148 51 111"/>
+    <path fill="#FFF29A" stroke="none" d="M75 66 Q88 46 123 48 Q136 49 140 51 Q102 50 75 66"/>
+    <path fill="#FFE982" stroke="none" d="M59 90 Q61 77 68 75 Q62 87 62 95 Z"/>
+    <ellipse cx="67" cy="116" rx="15" ry="13.5" fill="#F64027" stroke="#C63620" stroke-width="2"/>
+    <ellipse cx="178" cy="111" rx="15" ry="13.5" fill="#F64027" stroke="#C63620" stroke-width="2"/>
+    <path fill="none" stroke="#FF8B60" stroke-width="3" d="M59 114 L63 109 M64 116 L68 111 M169 109 L173 104 M174 111 L178 106"/>
+    <ellipse cx="88" cy="93" rx="11.5" ry="13" fill="#30201A" stroke="none"/>
+    <ellipse cx="154" cy="90" rx="11.5" ry="13" fill="#30201A" stroke="none"/>
+    <path fill="#A06436" stroke="none" d="M80 97 Q87 105 96 97 Q90 111 80 97 M146 94 Q154 101 162 94 Q156 108 146 94"/>
+    <ellipse cx="84.5" cy="88.5" rx="4.3" ry="4.5" fill="#FFFFFF" stroke="none"/>
+    <ellipse cx="150.5" cy="85.5" rx="4.3" ry="4.5" fill="#FFFFFF" stroke="none"/>
+    <path fill="#39221C" stroke="none" d="M115 100 Q122 97 128 99 Q126 103 122 104 Q118 104 115 100"/>
+    <path fill="none" stroke-width="3.6" d="M106 112 Q113 119 122 110 Q130 118 138 111"/>
+  </g>
+  <g id="paws" stroke="#39221C" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#FFD831" d="M52 132 Q58 122 74 129 C91 137 89 158 77 161 Q54 167 45 153 Q38 142 52 132 Z"/>
+    <path fill="#FFD831" d="M158 132 Q171 122 188 128 C204 135 203 152 189 159 Q175 166 156 157 Q144 146 158 132 Z"/>
+    <path fill="#FFA71B" stroke="none" d="M47 149 Q55 156 68 155 Q78 155 84 148 Q82 158 76 158 Q56 164 47 149 M153 149 Q176 161 197 143 Q194 157 178 159 Q159 160 153 149"/>
+    <path fill="none" stroke-width="3.5" d="M57 149 L58 159 M69 151 L70 161 M168 149 L168 159 M181 150 L181 160"/>
+    <path fill="none" stroke="#FFF093" stroke-width="4" d="M52 140 Q57 134 62 134 M160 140 Q167 133 174 133"/>
+  </g>
+  <g id="stars" stroke="#66401C" stroke-width="2.8" stroke-linejoin="round">
+    <path fill="#FFE766" d="M23 85 Q24 99 36 101 Q24 103 23 117 Q21 103 10 101 Q21 99 23 85 Z"/>
+    <path fill="#FFF29F" d="M132 4 Q135 14 143 16 Q134 18 132 28 Q130 18 122 16 Q130 14 132 4 Z"/>
+    <path fill="#FFE766" d="M337 95 Q338 105 347 107 Q338 109 337 120 Q335 109 327 107 Q335 105 337 95 Z"/>
+  </g>
+</svg>

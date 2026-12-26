@@ -1,0 +1,20 @@
+﻿1
+00:00:00,153 --> 00:00:01,558
+盯住杯子。
+Watch the cups.
+
+2
+00:00:01,633 --> 00:00:04,279
+珠子藏在左边这只杯子下。
+The pearl is under the left cup.
+
+3
+00:00:04,503 --> 00:00:08,419
+杯子开始换位，继续跟住藏珠的那只。
+The cups shuffle. Keep tracking the pearl.
+
+4
+00:00:09,103 --> 00:00:10,628
+选中间这只。
+The middle cup.
+

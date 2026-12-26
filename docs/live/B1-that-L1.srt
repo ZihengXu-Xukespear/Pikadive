@@ -1,0 +1,50 @@
+﻿1
+00:00:00,044 --> 00:00:02,199
+语音起点锁定上一帧。
+Pin the prior frame at speech onset.
+
+2
+00:00:02,274 --> 00:00:03,819
+就这张！帮我收藏一下。
+That one! Save it for me.
+
+3
+00:00:03,894 --> 00:00:07,990
+画面继续轮换，模型参考固定帧。
+The photos keep changing. The model has the pinned frame.
+
+4
+00:00:10,294 --> 00:00:13,605
+对照粉色城市，选上排中间。
+Match the pink city to the top middle.
+
+5
+00:00:21,059 --> 00:00:22,919
+这张！把它留下来。
+This one! Keep it, please.
+
+6
+00:00:22,994 --> 00:00:26,086
+第二轮记住紫色帆船。
+For round two, remember the purple sailboat.
+
+7
+00:00:29,594 --> 00:00:31,906
+选中上排左侧。
+The matching photo is at the top left.
+
+8
+00:00:36,032 --> 00:00:37,719
+就这张！帮我收藏一下。
+That one! Save it for me.
+
+9
+00:00:37,794 --> 00:00:40,918
+第三轮留意橙色灯塔。
+In round three, look for the orange lighthouse.
+
+10
+00:00:45,294 --> 00:00:48,989
+灯塔在下排右侧，模型选中它。
+The lighthouse is bottom right. The model selects it.
+

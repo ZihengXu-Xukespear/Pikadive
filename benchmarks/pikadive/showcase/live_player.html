@@ -1,0 +1,36 @@
+<style>
+#player{max-height:98vh;overflow:auto}
+#player video{max-height:calc(94vh - 112px);object-fit:contain}
+#player:fullscreen{display:flex;flex-direction:column;justify-content:center;background:#080d14;border:0;max-height:none;width:100%;height:100%}
+#player:fullscreen video{max-height:calc(100vh - 118px)}
+#player button{cursor:pointer;color:#f1f5ff;background:#263343;border:1px solid #3c4c62;min-height:34px;border-radius:8px;white-space:nowrap}
+.transport{display:flex;gap:10px;align-items:center;padding:12px 0 2px}
+input[type=range]{accent-color:#ffda65;flex:1;min-width:28px}
+output{font-variant-numeric:tabular-nums;color:#c3cfe0;font-size:13px;white-space:nowrap}
+#player .playpause{background:#ffda65;color:#1c2530;font-weight:700;min-width:52px}
+@media(max-width:560px){.transport{gap:5px}#player button{font-size:12px}output{font-size:10px}.fact{min-height:0}}
+</style>
+<video playsinline preload="metadata"></video><audio preload="none"></audio>
+<div class="transport"><button id="play" class="playpause">播放</button><input id="seek" type="range" aria-label="播放进度" min="0" max="100" value="0" step="0.05"><output id="stamp">0:00 / 0:00</output><button id="lang" title="切换中文或英文配音">中文</button><button id="expand">全屏</button></div>
+</dialog>
+<script>
+const el=id=>document.getElementById(id),modal=el('player'),v=modal.querySelector('video'),a=modal.querySelector('audio');let english=false;
+function time(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function align(){if(english&&Math.abs(a.currentTime-v.currentTime)>.11)a.currentTime=v.currentTime}
+function audio(){v.muted=english;el('lang').textContent=english?'English':'中文';if(english){align();if(!v.paused)a.play().catch(()=>{});}else a.pause()}
+function toggle(){if(v.paused)v.play().catch(()=>{});else v.pause()}
+function sync(){el('seek').value=100*v.currentTime/(v.duration||1);el('stamp').textContent=time(v.currentTime)+' / '+time(v.duration);align()}
+el('lang').onclick=()=>{english=!english;audio()};
+el('play').onclick=toggle;v.onclick=toggle;
+v.onplay=()=>{el('play').textContent='暂停';audio()};
+v.onplaying=audio;v.onwaiting=()=>a.pause();v.onpause=()=>{el('play').textContent='播放';a.pause()};
+v.onloadedmetadata=sync;v.ontimeupdate=sync;v.onseeked=audio;
+el('seek').oninput=()=>{if(v.duration){v.currentTime=v.duration*el('seek').value/100;align()}};
+el('expand').onclick=async()=>{if(document.fullscreenElement)await document.exitFullscreen();else await modal.requestFullscreen()};
+document.querySelectorAll('.cover').forEach(b=>b.onclick=()=>{
+el('name').textContent=b.dataset.title;v.src=b.dataset.src;a.src='audio/'+b.dataset.code+'.m4a';
+modal.showModal();v.play().catch(()=>{});audio()});
+el('close').onclick=()=>{v.pause();a.pause();if(document.fullscreenElement)document.exitFullscreen();modal.close()};
+modal.onclose=()=>{if(modal.open)return;v.pause();a.pause();for(const node of [a,v]){node.removeAttribute('src');node.load()}};
+modal.onkeydown=e=>{if(e.code==='Space'&&e.target!==el('seek')&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}};
+</script></html>

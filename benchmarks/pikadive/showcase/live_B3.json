@@ -1,0 +1,13 @@
+{
+  "start_s": 35.92,
+  "end_s": 62.8,
+  "cues": [
+    {"s": 36.0, "zh": "点击播放，倒计时开始。", "en": "Start the reel. The countdown begins."},
+    {"s": 40.1, "zh": "绿灯提示模型对比前后帧。", "en": "Green cues the model to compare frames."},
+    {"s": 43.55, "zh": "猫起跳，模型选跳跃声。", "en": "The cat jumps. The model picks jump."},
+    {"s": 48.45, "zh": "猫张嘴，模型选猫叫。", "en": "The cat opens its mouth. Pick meow."},
+    {"s": 52.25, "zh": "花盆落地，选碎裂声。", "en": "The pot breaks. Pick crash."},
+    {"s": 56.9, "zh": "猫叫再来一次，选三。", "en": "Another meow. The model picks three."},
+    {"s": 60.75, "zh": "最后选碎裂声。", "en": "Last, the crash."}
+  ]
+}

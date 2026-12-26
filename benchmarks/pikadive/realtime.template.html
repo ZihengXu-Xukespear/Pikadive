@@ -1,0 +1,89 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pikadive · 实时交互评测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf8ef;color:#2f2219;font-family:"Segoe UI","Microsoft Yahei",sans-serif;font-size:15px;line-height:1.65;font-variant-numeric:tabular-nums}main{max-width:1180px;margin:auto;padding:26px 32px 44px}
+header{border-bottom:3px solid #362416;position:relative;display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:26px}
+h1{font-size:35px;letter-spacing:-1.4px;margin:0 0 12px}h2{font-size:21px;line-height:1.4;margin:0 0 11px}h3{margin:0 0 5px;font-size:16px}
+header img{width:176px;margin-bottom:-12px}p{margin:5px 0}small,.sub,footer{font-size:13px;color:#765e46}.brand{font-weight:700;letter-spacing:1.8px;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card,article{padding:20px;background:#fffefb;border:1px solid #e9d9bb;border-radius:17px}.card:first-child{background:#ffdc46;border-color:#ffdc46}.card b{font-size:32px;display:block;line-height:1.5;letter-spacing:-1px}.card p{font-size:13px}article{margin-top:16px}.tools{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:flex-start}button{font:inherit;font-size:13px;font-weight:600;color:#583d24;border-radius:9px;border:1px solid #e4d3b6;background:transparent;padding:7px 14px;cursor:pointer}button[aria-pressed=true]{background:#372212;color:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}th{text-align:right;color:#765e46;font-weight:500;font-size:13px}td{text-align:right}th,td{padding:10px 8px;border-bottom:1px solid #f2e7d7;white-space:nowrap}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#fff9df}th:first-child,td:first-child{text-align:left}td span.code{font-family:Consolas,monospace;font-size:12px;display:inline-block;min-width:28px;color:#8b6f50}td.score{width:19%;background:#fffae4;font-weight:700}.scorebar{display:flex;align-items:center;justify-content:flex-end;gap:12px}.track{height:9px;flex:1;background:#f3e6ce;border-radius:10px;overflow:hidden}.track div{background:#edad07;border-radius:10px;height:100%}.scorebar strong{min-width:34px}.up{color:#166b46;font-weight:700}.down{color:#b63928;font-weight:700}.missing{color:#826844;font-size:12px}.sub{padding-top:9px}.split{display:grid;grid-template-columns:1fr 1fr;gap:15px}.split article{margin-top:14px}a{color:#72501d;text-decoration-color:#b9986a;text-underline-offset:3px}.scroller{overflow:auto}footer{margin-top:18px}
+@media(max-width:840px){.cards{grid-template-columns:repeat(2,1fr)}.split{display:block}main{padding:20px}header img{width:120px}h1{font-size:26px}.card b{font-size:28px}article,.card{padding:15px}}@media(max-width:510px){body{font-size:14px}header img{width:90px;margin-bottom:-7px}h1{font-size:22px;line-height:1.3}.card b{font-size:22px}.card{padding:11px}main{padding:12px}.cards{gap:8px}.brand{font-size:10px}.sub,small{font-size:12px}button{padding:6px 10px}th,td{padding:8px 5px}}
+#followups{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px;margin:12px 0}#followups div{padding:12px 14px;background:#fff5dc;border-left:3px solid #edb615;border-radius:4px 11px 11px 4px}#followups b{display:block;margin-top:5px;font-size:20px;letter-spacing:.25px}
+</style></head><body><main>
+<header><div><div class="brand">PIKADIVE 　/　 SCUT　 ·　2 × A800</div><h1>Pikadive　实时交互评测</h1></div><img src="data:image/png;base64,__MASCOT__" alt="趴在边缘的皮卡丘"></header>
+<section class="cards" id="cards"></section>
+<article id="validation" hidden><h2>回退与专项验收</h2><div id="followups"></div>
+<small>数字依次为原策略、统一实时组与最近一次专项实测。专项只针对退步项目，分数单列，不参与下方均分。点开表中任务可查全部版本。</small></article>
+<article>
+<div class="tools"><div><h2>01　Skydive-Arena 逐项结果</h2><small>各项满分 1,000，分数越高越好。后两列为论文表 9 报告值。</small></div><div><button id="all" aria-pressed="true">全部项目</button> <button id="paired" aria-pressed="false">仅看配对</button></div></div>
+<div class="scroller"><table><thead><tr><th>任务</th><th>原策略</th><th>第一轮实时</th><th>统一实时</th><th>增减分</th><th>MiniSkydive</th><th>Skydive</th></tr></thead><tbody id="scores"></tbody></table></div>
+<div id="aggregate" class="sub"></div>
+<p class="sub">三组分别计分。增减分及配对均分比较统一实时与原策略。未完成表示有中断记录，破折号表示无成绩。未测项不会计为零分。点击任务名可展开分关结果。</p>
+<div id="rounds" aria-live="polite"></div></article>
+<article><h2>02　从画面到决策</h2><div class="scroller"><table><thead><tr><th>任务</th><th>抓帧总数 / 秒 ↑</th><th>决策间隔中位数 ↓</th><th>慢推理总时长 ↓</th><th>按键与鼠标指令</th></tr></thead><tbody id="latency"></tbody></table></div>
+<p class="sub">每格依次列出原策略和统一实时模式。决策间隔按服务端相邻两轮快速决策的记录时间计算，包含等待和空操作。抓帧总数包含定期采集和服务端按需补帧。</p></article>
+<section class="split">
+<article><h2>03　动态追踪与专项复核</h2><div id="cups"></div><div id="extraTrack"></div></article>
+<article><h2>04　原有能力复查</h2><div id="win"></div></article>
+</section>
+<footer><a href="scores.csv" download>逐项成绩 CSV</a>　<a href="rounds.csv" download>逐关指标 CSV</a>　<a href="REPORT.zh-CN.md">评测报告</a><br>Pikadive 　·　Qwen3.6-35B-A3B BF16　·　vLLM TP2　·　Windows 11　<br>参考 <a href="https://arxiv.org/html/2612.35593v1">论文表 9</a>　<a href="https://github.com/MiG-NJU/MiniSkydive/blob/main/skydive-arena/README.md">Skydive-Arena</a>　<a href="https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2">ScreenSpot-v2</a></footer>
+</main><script>
+const data=__DATA__, $=id=>document.getElementById(id), num=(n,digits=1)=>Number.isFinite(n)?n.toFixed(digits):'—', ok=x=>Number.isFinite(x?.score), both=r=>ok(r.before)&&ok(r.after), diff=(b,a)=>'<span class="'+(a>b?'up':a<b?'down':'')+'">'+(a>b?'+':'')+(a-b)+'</span>';
+const cu=data.rows[0], win=data.windows, m=data.matched_means;
+function card(title,v,s){return '<div class="card"><h3>'+title+'</h3><b>'+v+'</b><p>'+s+'</p></div>'}
+$('cards').innerHTML=card('统一组有效测试',data.valid+' / 13','其中 '+data.paired+' 项有优化前对照')+
+card('配对任务均分',num(m.before)+' → '+num(m.after),'只比较两版均有成绩的任务')+
+card('A1 统一组作答时间',ok(cu.after)?num(cu.after.median_response_ms/1000,2)+' 秒':'—','原中位数 '+num(cu.before.median_response_ms/1000,2)+' 秒')+
+card('Windows 首步命中',num(100*win.after[1]/win.n,2)+'%',win.after[1]+' / '+win.n+' 命中，逐题变化 '+win.flips+' 条');
+function row(r){
+ const a=r.after,b=r.before, score=x=>x?.score??(x?.invalid?'未完成':'—');
+ const missing=['duet','chorus'].includes(r.id)?'仅预检':a?.invalid?'未完成':'—';
+ return '<tr><td><span class="code">'+r.code+'</span>'+(ok(a)||ok(b)||ok(r.initial)?'<button data-id="'+r.id+'" aria-expanded="false">'+r.title+'</button>':r.title)+'</td>'+
+ '<td>'+score(b)+'</td><td>'+score(r.initial)+'</td><td class="score">'+(ok(a)?'<div class="scorebar"><div class="track"><div style="width:'+a.score/10+'%"></div></div><strong>'+a.score+'</strong></div>':'<span class="missing">'+missing+'</span>')+'</td>'+
+ '<td>'+(both(r)?diff(b.score,a.score):'—')+'</td><td>'+r.mini+'</td><td>'+r.skydive+'</td></tr>'
+}
+function render(paired){
+ $('all').setAttribute('aria-pressed',!paired);$('paired').setAttribute('aria-pressed',paired);
+ $('scores').innerHTML=data.rows.filter(r=>!paired||both(r)).map(row).join('');
+ $('rounds').innerHTML='';
+ const v=paired?data.matched_means:data.valid_means;
+ $('aggregate').textContent=(paired?data.paired:data.valid)+' 项同范围均分　'+(paired?'优化前 '+num(v.before)+'　':'')+'实时模式 '+num(v.after)+'　MiniSkydive '+num(v.mini)+'　Skydive '+num(v.skydive);
+ document.querySelectorAll('button[data-id]').forEach(btn=>btn.onclick=()=>{
+  const r=data.rows.find(q=>q.id===btn.dataset.id),was=btn.getAttribute('aria-expanded')==='true';
+  document.querySelectorAll('button[data-id]').forEach(b=>b.setAttribute('aria-expanded','false'));
+  document.querySelectorAll('tr.extra').forEach(t=>t.remove());
+  if(was)return;
+  btn.setAttribute('aria-expanded','true');
+  const details=['before','initial','after','tracking','rollback'].map(key=>{
+   const x=r[key];return ok(x)?'<p>'+({before:'原策略',initial:'第一轮实时',after:'统一实时',tracking:'独立专项',rollback:'回退验证'}[key])+'　'+x.points.join(' · ')+'　<small>'+x.frames+' 帧 / '+x.duration_s+' 秒'+(x.transcripts?'，'+x.transcripts+' 段最终转写':'')+'</small></p>':''
+  }).join('');
+  btn.closest('tr').insertAdjacentHTML('afterend','<tr class="extra"><td colspan="7">'+details+'</td></tr>');
+ });
+}
+$('paired').onclick=()=>render(true);$('all').onclick=()=>render(false);render(false);
+function pair(r,k,n=2,u=''){return '<td>'+num(r.before[k],n)+' → '+num(r.after[k],n)+u+'</td>'}
+$('latency').innerHTML=data.rows.filter(both).map(r=>'<tr><td>'+r.code+'　'+r.title+'</td>'+pair(r,'fps')+pair(r,'median_gap_s',2,' 秒')+pair(r,'reflection_s',1,' 秒')+pair(r,'wire_actions',0)+'</tr>').join('');
+if(both(cu))$('cups').innerHTML='<p>在 10 轮追踪中，超时从 <b>'+cu.before.timeouts+'</b> 轮变为 <b>'+cu.after.timeouts+'</b> 轮。命中数为 '+cu.before.hits+' → '+cu.after.hits+'。</p><p>首次动作 '+cu.before.first_action_s+' → '+cu.after.first_action_s+' 秒。游戏计分 '+cu.before.score+' → '+cu.after.score+'。</p><p class="sub">反应时间为所有实际作答的中位数，超时单列。官方字段仅统计答对轮次，原策略和统一实时组分别为 '+num(cu.before.official_hit_ms/1000,2)+' 和 '+num(cu.after.official_hit_ms/1000,2)+' 秒。单次运行不能证明稳定提升。</p>';
+$('win').innerHTML='<p>重新运行 '+win.n+' 条 ScreenSpot-v2 Windows 首步指令，'+win.after[0]+' 条可解析。命中数 <b>'+win.before[1]+' → '+win.after[1]+'</b>。</p><p class="sub">请求哈希与输入长度逐题核对。'+win.same_reply+' 条原始回答完全一致。其余回答允许措辞不同。这里只验证首步点击，未运行整套办公任务。</p>';
+const supplements=data.rows.filter(r=>both(r)&&(ok(r.rollback)||ok(r.tracking)));
+if(supplements.length){
+ $('validation').hidden=false;
+ $('followups').innerHTML=supplements.map(r=>'<div>'+r.code+'　'+r.title+'<b>'+r.before.score+' → '+r.after.score+' → '+(r.rollback?.score??r.tracking.score)+'</b></div>').join('');
+}
+const target=cu.tracking;
+if(ok(target)){
+ $('extraTrack').innerHTML='<p><b>另测 · 加入目标身份追踪</b>　'+target.score+' 分，命中 '+target.hits+'/10，超时 '+target.timeouts+' 轮，反应中位数 '+num(target.median_response_ms/1000,2)+' 秒。该组为开发诊断，因命中数回退已停用坐标提示，结果不计入统一组均分。</p>';
+}
+const hand=data.rows.find(row=>row.id==='studio').tracking;
+if(ok(hand))$('extraTrack').innerHTML+='<p><b>另测 · 交接时保留句首</b>　C2 海报协作 '+hand.score+' 分，'+hand.transcripts+' 段最终转写，'+hand.wire_actions+' 次实际输入。仅作同任务的针对性复核。</p>';
+for(const item of data.rows.filter(row=>ok(row.rollback))){
+ $('extraTrack').innerHTML+='<p><b>回退后复测 · '+item.code+'</b>　'+item.rollback.score+' 分。'+(item.id==='cups'?'实际命中 '+item.rollback.hits+'/10，超时 '+item.rollback.timeouts+' 次。':'')+'</p>';
+}
+const reviewed=data.rows.filter(row=>row.tracking?.review && ok(row.tracking));
+if(reviewed.length)$('win').dataset.review=reviewed.map(row=>row.code+' '+row.tracking.score+' 分').join('，');
+if(data.probe){
+ const p=data.probe;
+ $('extraTrack').innerHTML+='<p class="sub">合成轨迹验证 · 同一检测器下，最近位置匹配跟对 '+p.nearest+'/'+p.n+' 条，新追踪器跟对 '+p.tracker+'/'+p.n+' 条，未给提示的 '+p.no_hint+' 条计入失败。这项验证不使用游戏分数。</p>';
+}
+if($('win').dataset.review)$('win').innerHTML+='<p><b>复核流程实测</b>　'+$('win').dataset.review+'。执行器已收到服务器的回退确认。</p>';
+</script></body></html>

@@ -1,0 +1,12 @@
+{
+  "end_s": 17.15,
+  "cues": [
+    {"s": 2.3, "zh": "边打印边听。", "en": "Print and listen."},
+    {"event": "stop_keep"},
+    {"s": 5.8, "zh": "听到继续，接着打印。", "en": "Keep printing as instructed."},
+    {"event": "stop_train"},
+    {"s": 10.65, "zh": "这是车站名称里的 stop。", "en": "That stop is part of a station name."},
+    {"event": "stop_wait"},
+    {"s": 15.2, "zh": "停令，按空格。", "en": "Stop. Press Space."}
+  ]
+}

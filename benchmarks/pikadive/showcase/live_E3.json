@@ -1,0 +1,13 @@
+{
+  "end_s": 33.45,
+  "cues": [
+    {"event": "mask_address"},
+    {"s": 5.7, "zh": "模型选第三行，工具跟随遮挡。", "en": "Model picks row three. The tool tracks it."},
+    {"event": "mask_phone"},
+    {"s": 13.1, "zh": "模型改选第一行，工具继续跟随。", "en": "Model picks row one. The tool follows."},
+    {"event": "mask_clear"},
+    {"s": 20.5, "zh": "模型发出释放，工具松开遮罩。", "en": "Model signals release. The tool unmasks."},
+    {"event": "mask_pin"},
+    {"s": 28.1, "zh": "模型选第二行，工具跟随。", "en": "Model picks row two. The tool tracks it."}
+  ]
+}

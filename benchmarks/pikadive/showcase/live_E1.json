@@ -1,0 +1,8 @@
+{
+  "cues": [
+    {"s": 3.2, "zh": "画面工具检测当前落点区域的活动列。", "en": "The vision tool finds the active column at the hit line."},
+    {"s": 10.0, "zh": "工具裁剪可见标记，交给 35B 读取。", "en": "A crop of the visible label goes to the 35B model."},
+    {"s": 17.5, "zh": "模型返回识别结果，执行器发送对应输入。", "en": "The model returns the label and the executor sends the input."},
+    {"s": 24.0, "zh": "画面持续更新，系统跟随新的落点。", "en": "The system watches the live view for the next target."}
+  ]
+}

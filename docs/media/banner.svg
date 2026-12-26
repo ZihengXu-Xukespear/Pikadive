@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="308" viewBox="0 0 1280 308" role="img" aria-labelledby="title desc">
+<title id="title">Pikadive</title><desc id="desc">A Windows desktop agent that listens while it acts</desc>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2=".22"><stop stop-color="#fff1af"/><stop offset=".48" stop-color="#fffbf2"/><stop offset="1" stop-color="#ffe5d1"/></linearGradient>
+<linearGradient id="ray"><stop stop-color="#f29e24"/><stop offset="1" stop-color="#fb6c39"/></linearGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#181e2b" opacity=".12"/></pattern>
+<clipPath id="clip"><rect width="1280" height="308" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<path fill="url(#sky)" d="M0 0H1280V308H0Z"/>
+<path d="M0 0H256V308H0ZM1024 0H1280V308H1024Z" fill="url(#dot)"/>
+<path d="M-50 94 C 110 25 170 300 383 304 M920 314 C 1120 226 1178 22 1340 60" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 104 C 110 33 170 305 383 314 M920 320 C 1120 234 1178 31 1340 73" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 114 C 110 41 170 310 383 324 M920 326 C 1120 242 1178 40 1340 86" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 124 C 110 49 170 315 383 334 M920 332 C 1120 250 1178 49 1340 99" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 134 C 110 57 170 320 383 344 M920 338 C 1120 258 1178 58 1340 112" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 144 C 110 65 170 325 383 354 M920 344 C 1120 266 1178 67 1340 125" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 154 C 110 73 170 330 383 364 M920 350 C 1120 274 1178 76 1340 138" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 164 C 110 81 170 335 383 374 M920 356 C 1120 282 1178 85 1340 151" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 174 C 110 89 170 340 383 384 M920 362 C 1120 290 1178 94 1340 164" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 184 C 110 97 170 345 383 394 M920 368 C 1120 298 1178 103 1340 177" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 194 C 110 105 170 350 383 404 M920 374 C 1120 306 1178 112 1340 190" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 204 C 110 113 170 355 383 414 M920 380 C 1120 314 1178 121 1340 203" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 214 C 110 121 170 360 383 424 M920 386 C 1120 322 1178 130 1340 216" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<path d="M-50 224 C 110 129 170 365 383 434 M920 392 C 1120 330 1178 139 1340 229" fill="none" stroke="url(#ray)" opacity=".36" stroke-width="1.4"/>
+<rect x="48" y="137.6" width="5.5" height="6.8" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="57" y="134.8" width="5.5" height="12.4" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="66" y="131.3" width="5.5" height="19.4" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="75" y="131.2" width="5.5" height="19.6" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="84" y="136.5" width="5.5" height="8.9" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="93" y="131.8" width="5.5" height="18.4" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="102" y="116.4" width="5.5" height="49.2" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="111" y="108.3" width="5.5" height="65.4" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="120" y="119.2" width="5.5" height="43.7" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="129" y="138.0" width="5.5" height="6.1" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="138" y="113.3" width="5.5" height="55.3" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="147" y="89.3" width="5.5" height="103.4" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="156" y="93.4" width="5.5" height="95.2" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="165" y="122.1" width="5.5" height="37.9" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="174" y="132.5" width="5.5" height="16.9" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="183" y="108.1" width="5.5" height="65.9" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="192" y="100.9" width="5.5" height="80.3" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="201" y="115.6" width="5.5" height="50.7" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="210" y="134.6" width="5.5" height="12.9" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="219" y="132.5" width="5.5" height="16.9" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="228" y="126.2" width="5.5" height="29.6" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="237" y="128.4" width="5.5" height="25.2" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="246" y="134.3" width="5.5" height="13.3" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="255" y="138.0" width="5.5" height="6.1" rx="2.75" fill="#b06813" opacity=".78"/>
+<rect x="264" y="136.7" width="5.5" height="8.6" rx="2.75" fill="#b06813" opacity=".78"/>
+<g transform="translate(1037 74) rotate(-8 85 60)">
+<rect x="10" y="15" width="160" height="114" rx="18" fill="#e5a257" opacity=".3"/>
+<rect width="160" height="114" rx="18" fill="#fffaf1" stroke="#b17336" stroke-width="2.5"/>
+<path d="M0 30H160" stroke="#c48748" stroke-width="2"/>
+<g fill="#ff9c45"><circle cx="19" cy="16" r="4.6"/><circle cx="35" cy="16" r="4.6"/><circle cx="51" cy="16" r="4.6"/></g>
+<rect x="17" y="47" width="60" height="49" rx="8" fill="#ffdc61"/>
+<path d="M94 55H139M94 68H129M94 81H113" fill="none" stroke="#dca476" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 73L123 155L135 128L160 152L173 139L148 115L177 105Z" fill="#23293a" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<g transform="translate(376 78)"><rect width="95" height="95" rx="27" fill="#1c2334"/><path d="M50 14H74L50 43H70L27 84L38 53H19Z" fill="#ffda48"/><circle cx="72" cy="68" r="7" fill="#ff8059"/></g>
+<text font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" x="488" y="162" font-size="104" font-weight="800" letter-spacing="-5" fill="#181e2b">Pikadive</text>
+<text font-family="Segoe UI,Helvetica,Arial,sans-serif" x="640" y="228" text-anchor="middle" font-size="28" font-weight="500" letter-spacing="-.2" fill="#58483a">A Windows desktop agent that listens while it acts</text>
+</g></svg>

@@ -1,0 +1,17 @@
+{
+  "end_s": 52.1,
+  "cues": [
+    {"event": "festival_intro"},
+    {"s": 5.7, "zh": "三位艺人依次出现，留意他们的要求。", "en": "Three artists arrive. Note each request."},
+    {"s": 13.2, "zh": "记住舞台和时段限制，稍后排班。", "en": "Remember the stage and time restrictions."},
+    {"event": "festival_posters"},
+    {"s": 22.65, "zh": "把海报逐张拖到对应画框。", "en": "Drag each poster to its matching frame."},
+    {"event": "festival_lights"},
+    {"s": 31.5, "zh": "35B 选灯序号，工具定位点击。", "en": "35B picks the lamp. Tool clicks it."},
+    {"event": "festival_plan"},
+    {"s": 37.0, "zh": "凭记忆选艺人、舞台和时段。", "en": "Use memory to place each artist and time."},
+    {"s": 42.0, "zh": "继续安排第二、第三位艺人。", "en": "Place the remaining two artists."},
+    {"s": 46.4, "zh": "核对排班，按勾提交。", "en": "Check the lineup and submit."},
+    {"event": "festival_good"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "end_s": 40.95,
+  "cues": [
+    {"s": 2.3, "zh": "企鹅要回家，先看前方的冰面。", "en": "The penguin needs a path home across the ice."},
+    {"s": 10.65, "zh": "搭好第一座桥，企鹅继续走。", "en": "The first bridge is in place. On it goes."},
+    {"s": 15.2, "zh": "再接上下一段，留意前面的水面。", "en": "Connect the next stretch and watch the water."},
+    {"s": 20.2, "zh": "企鹅落水一次，接着补桥。", "en": "It splashes once. Build the next bridges."},
+    {"s": 25.7, "zh": "桥已画好，企鹅继续向右。", "en": "The bridges are drawn. The penguin moves right."},
+    {"s": 30.5, "zh": "冰屋出现了，企鹅继续朝终点走。", "en": "The igloo comes into view as it heads home."},
+    {"s": 38.8, "zh": "企鹅安全到家。", "en": "Home safe at last."}
+  ]
+}

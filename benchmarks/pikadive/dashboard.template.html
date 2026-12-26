@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pikadive · 实测结果</title>
+<style>
+*{box-sizing:border-box}body{background:#fcf8ed;color:#352417;margin:0;font:15px/1.65 "Segoe UI","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1110px;margin:auto;padding:24px 24px 44px}
+header{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:3px solid #382216;gap:15px}
+header img{width:174px;max-width:36%;margin-bottom:-13px;z-index:1}h1{font-size:32px;line-height:1.25;margin:18px 0 14px;letter-spacing:-.8px}
+b{font-weight:700}small,.note,footer{font-size:13px;color:#725d45}p{margin:9px 0}h2{font-size:19px;margin:0 0 10px}h3{font-size:15px;margin:12px 0 4px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin:20px 0}
+article{min-width:0;background:#fffefa;border:1px solid #e6d8bf;border-radius:18px;padding:21px}
+strong{font-size:41px;line-height:1.4;letter-spacing:-1.5px;margin-right:10px}
+.lead{background:#ffda46;display:flex;align-items:center;justify-content:space-between;padding:19px 24px;border-radius:18px;margin-top:23px}
+.lead p{margin:3px 0 0;font-weight:500}.lead>div:first-child{min-width:185px}.lead>div+div{border-left:1px solid #8d642980;padding-left:26px}
+.row{display:grid;grid-template-columns:130px 1fr 64px;gap:10px;align-items:center;margin:12px 0;font-size:14px}
+.row>span:last-child{text-align:right;font-weight:650}
+.track{height:13px;background:#f4ebdc;border-radius:5px;overflow:hidden}.line{height:100%;background:#a5815d;border-radius:5px}
+.ours .line{background:#f2b316}.ours{font-weight:700}
+button{border:1px solid #e6d8bf;border-radius:8px;margin:2px 4px 2px 0;font:inherit;padding:3px 12px;background:#fffefa;cursor:pointer;color:inherit;font-size:13px}
+button[aria-pressed=true]{background:#3f291a;color:white;border-color:#3f291a}button:focus-visible{outline:3px solid #d89410}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px}td,th{padding:7px 0;border-bottom:1px solid #eee3ce}th{color:#715234;font-size:13px;font-weight:500}td:first-child,th:first-child{text-align:left}tr:last-child td{border:none}
+a{color:#854314;text-decoration-thickness:1px;text-underline-offset:4px}.tag{display:inline-block;padding:3px 9px;background:#ffefb5;border-radius:7px;font-size:13px;margin-top:8px}
+@media(max-width:790px){.grid{grid-template-columns:1fr}main{padding:16px 14px}h1{font-size:24px}.lead{display:block;padding:18px}.lead>div+div{border:none;padding:0}header img{margin-bottom:-8px}article{padding:16px}.row{grid-template-columns:118px 1fr 60px;gap:5px}}
+@media print{body{background:white}main{padding:4px}article{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main>
+<header><div><small>2026.12.24　/　SCUT　·　Qwen3.6-35B-A3B　·　vLLM BF16</small><h1>Pikadive　桌面能力实测</h1></div><img src="data:image/png;base64,__MASCOT__" alt=""></header>
+<div class="lead"><div><b>ScreenSpot-v2</b><br><strong id="overall"></strong></div><div><b>截图定位和首步命令分开计分</b><p><span id="method"></span></p></div></div>
+<section class="grid">
+<article><h2>01　定位成绩与公开结果</h2><div id="compare"></div>
+<p class="note">条形从 0% 起算。+ V 表示加入验证器。其余数值来自各论文或模型卡，不同配置仅供参考。</p></article>
+<article><h2>02　哪类目标更容易点错</h2><div id="tabs"></div><div id="breakdown" aria-live="polite"></div>
+<p class="note">按公开数据文件分组。Windows 是桌面分区中的 159 条。文字或图标取自数据标注。</p></article>
+<article><h2>03　Windows 首步命令回放</h2><div id="win"></div><p>原始回答完全相同。增加对明确的 <code>click(x,y)</code> 写法的支持后，多命中 20 条。</p>
+<p class="note">这是实际系统提示下的首步离线回放。修改前后均未执行真实桌面动作，不能代替多步任务成功率。</p></article>
+<article><h2>04　一张还是两张 A800</h2><div id="gpu"></div><p><b>双卡先出字，单卡更早写完 32 个 token。</b></p><p class="note">24 对相同请求，另各 4 次预热。计时在计算节点完成，包含图片请求，不含 Windows 采集和隧道。</p></article>
+<article><h2>05　中英文语音识别</h2><div id="voice"></div><p class="note">每种语言 68 段，使用预切分 Arena 提示音。中文以字符计，英文以词计，不含麦克风和语音分段。</p></article>
+<article><h2>06　Skydive-Arena 动态视觉</h2><div id="arena"></div><p class="note">英文连续模式，每项满分 1,000。只做 13 项中的两项，硬件和采样频率不同，不计算总榜。A1 超时 6 / 10 轮，A2 通过 0 / 5 关。另两列取自<a href="https://arxiv.org/html/2612.35593v1">论文表 9</a>。</p></article>
+</section>
+<footer>公开来源　<a href="https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2">ScreenSpot-v2</a>　<a href="https://arxiv.org/html/2410.23218v1">OS-Atlas</a>　<a href="https://github.com/microsoft/GUI-Actor#-main-results">GUI-Actor</a>　<a href="https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B">UI-TARS-1.5</a>　<a href="https://github.com/MiG-NJU/MiniSkydive/blob/main/skydive-arena/README.md">Skydive-Arena</a></footer>
+</main>
+<script>
+const d=__DATA__, $=id=>document.getElementById(id);
+function bar(name,v,ours=false){
+ return '<div class="row '+(ours?'ours':'')+'"><span>'+name+'</span><div class="track"><div class="line" style="width:'+v+'%"></div></div><span>'+v.toFixed(2)+'%</span></div>'
+}
+function table(head,rows){return '<table><thead><tr>'+head.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+$('overall').textContent=d.groups.all.pct+'%';
+$('method').textContent=d.groups.all.hits.toLocaleString('en-US')+' / '+d.groups.all.n.toLocaleString('en-US')+' 个点落入目标框。事后提取坐标，严格符合 click X Y 的回答为 '+(d.strict.n-d.strict.bad_output)+' 条。若缺少 XML 结束标签也判错，定位命中率为 '+d.sensitivity.pct_excluding_unclosed.toFixed(2)+'%。';
+$('compare').innerHTML=[['UI-TARS-1.5',94.2],['Pikadive 定位',d.groups.all.pct,true],['GUI-Actor-7B + V',92.5],['GUI-Actor-7B',92.1],['Qwen2.5-VL-7B',88.8],['OS-Atlas-7B',84.12]].map(r=>bar(...r)).join('');
+const names={all:'全部',desktop:'桌面',windows:'Windows',mobile:'移动',web:'网页'};
+function show(key){const v=d.groups[key];let prefix=key==='all'?'':key+'-';$('breakdown').innerHTML='<p><strong>'+v.pct.toFixed(2)+'%</strong>'+v.hits+' / '+v.n+' 命中</p>'+bar('文字',d.groups[prefix+'text'].pct,true)+bar('图标',d.groups[prefix+'icon'].pct);Array.from($('tabs').children).forEach(b=>b.setAttribute('aria-pressed',b.value===key))}
+for(let key in names){const b=document.createElement('button');b.textContent=names[key];b.value=key;b.onclick=()=>show(key);$('tabs').appendChild(b)}show('all');
+$('win').innerHTML=bar('修复前　119/159',100*d.parser[0]/159)+bar('修复后　139/159',100*d.parser[1]/159,true);
+const one=d.speed.tp1,two=d.speed.tp2;
+$('gpu').innerHTML=table(['单并发','单卡','双卡'],[['首字中位数',one.ttft_ms.median.toFixed(1)+' ms',two.ttft_ms.median.toFixed(1)+' ms'],['首字 P95',one.ttft_ms.p95.toFixed(1)+' ms',two.ttft_ms.p95.toFixed(1)+' ms'],['解码 token/s',one.decode_tps,two.decode_tps],['总时长中位数',(one.e2e_ms.median/1000).toFixed(3)+' s',(two.e2e_ms.median/1000).toFixed(3)+' s']]);
+$('voice').innerHTML=table(['语言','错误率','整句一致','耗时中位数'],['zh','en'].map(k=>{const v=d.voice[k];return [k==='zh'?'中文':'英文',(100*v.error_rate).toFixed(2)+'%',(100*v.exact_match_rate).toFixed(1)+'%',v.latency_ms_p50.toFixed(1)+' ms']}));
+$('arena').innerHTML=table(['项目','Pikadive','MiniSkydive','Skydive'],[['A1 追踪',d.arena.cups.score??'无有效分',355,768],['A2 画线',d.arena.penguin.score??'无有效分',316,716]]);
+</script></html>

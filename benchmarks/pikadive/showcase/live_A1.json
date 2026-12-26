@@ -1,0 +1,9 @@
+{
+  "end_s": 15.25,
+  "cues": [
+    {"s": 4.7, "zh": "盯住杯子。", "en": "Watch the cups."},
+    {"s": 6.18, "zh": "珠子藏在左边这只杯子下。", "en": "The pearl is under the left cup."},
+    {"s": 9.05, "zh": "杯子开始换位，继续跟住藏珠的那只。", "en": "The cups shuffle. Keep tracking the pearl."},
+    {"s": 13.65, "zh": "选中间这只。", "en": "The middle cup."}
+  ]
+}

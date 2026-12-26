@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pikadive · Arena 放映室</title>
+<style>
+:root{color-scheme:dark;--gold:#ffdc63;--sub:#aab7c8;--stroke:#303947;--bg:#0d121c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#f2f5fb;font-family:"Segoe UI","Microsoft YaHei UI",sans-serif}
+button,a{font:inherit;cursor:pointer;color:inherit;text-decoration:none;transition:.2s}
+button{border:none;background:none;border-radius:9px}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{border-bottom:1px solid var(--stroke);background:#101623}
+.wrap{width:min(1460px,95vw);margin:auto}
+header .wrap,.brand,.languages,.meta,.links,.tabs,.controls{display:flex;align-items:center}
+header .wrap{min-height:72px;justify-content:space-between;gap:16px}
+.brand{font-size:23px;letter-spacing:-.6px;font-weight:750;gap:11px}
+.brand span{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:700}
+svg{width:32px;height:32px}.tabs,.languages{padding:4px;background:#090f18;border:1px solid #273241;border-radius:12px;gap:4px}
+.tabs button,.languages button{font-weight:600;font-size:14px;padding:8px 16px;color:var(--sub)}
+button:hover,.links a:hover{color:#fff;background:#253042}
+.tabs button[aria-pressed=true],.languages button[aria-pressed=true]{background:var(--gold);color:#191914}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(316px,345px);gap:26px;padding:24px 0 8px}
+.stage{max-width:min(100%,calc((100vh - 235px)*1.18519));min-width:min(100%,510px);margin:0 auto}
+video{width:100%;aspect-ratio:32/27;display:block;background:#090e15;border-radius:14px;box-shadow:0 0 0 1px #2d3647}
+.controls{margin-top:17px;gap:10px;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:21px;margin:0 0 5px;letter-spacing:.15px}small,.details{color:var(--sub);font-size:13px}
+.meta{gap:10px;flex-wrap:wrap}
+.languages button{padding:6px 12px;font-size:13px}
+.details{line-height:1.75;margin:10px 0 0}.links{gap:8px;flex-wrap:wrap}
+.links a{font-size:13px;color:#dce7fc;border:1px solid var(--stroke);padding:6px 11px;border-radius:8px}
+aside{min-width:0}
+.rail{display:flex;justify-content:space-between;align-items:center;margin:0 4px 13px}
+.rail b{font-size:16px}#count{color:var(--sub);font-size:13px}
+.list{overflow-y:auto;max-height:calc(100vh - 219px);min-height:400px;padding:1px 7px 2px 1px;scrollbar-width:thin;scrollbar-color:#42516a #0e141e}
+.item{width:100%;display:grid;grid-template-columns:102px 1fr;gap:13px;text-align:left;align-items:center;padding:10px;border:1px solid transparent;margin-bottom:6px;border-radius:12px}
+.item[aria-current=true]{border-color:#a88e52;background:#27251f}
+.item img{display:block;width:102px;height:76px;object-fit:cover;border-radius:6px}
+.item b,.item span,.item em{display:block}
+.item b{font-size:15px;margin:4px 0 7px}
+.item span{font-size:12px;color:#aab7c8;line-height:1.35}
+.item em{font-size:12px;color:#ffdc63;font-style:normal}
+.item em.aid{color:#94edd8}
+#more{font-size:12px;color:var(--sub);line-height:1.8;margin:12px 6px 0}
+footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--stroke);margin-top:20px;padding:18px 0 24px;color:var(--sub);font-size:12px;gap:12px;flex-wrap:wrap}
+footer a:hover{color:var(--gold)}
+@media(max-width:1080px){.stage{min-width:0;max-width:100%}main{grid-template-columns:minmax(0,1fr) 305px;gap:17px}.list{max-height:69vw}.item{grid-template-columns:88px 1fr;gap:10px;padding:8px}.item img{width:88px;height:66px}.item b{font-size:14px}}
+@media(max-width:820px){header .wrap{padding:12px 0;flex-wrap:wrap}.brand{font-size:20px}.brand span{font-size:10px}.tabs button{padding:7px 11px;font-size:13px}.stage{width:100%}main{display:block;padding-top:16px}.list{max-height:none;min-height:0;overflow:visible}aside{margin-top:23px}.controls{gap:12px}.item img{width:102px;height:76px}.item{grid-template-columns:102px 1fr;gap:18px}h1{font-size:18px}.links{margin-top:5px}}
+</style>
+<header><div class="wrap">
+<div class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#ffdc63"/><path d="M20 4 7 19h9l-3 11 14-17h-9z" fill="#171b27"/></svg>Pikadive <span>ARENA</span></div>
+<nav class="tabs" aria-label="影片分组"><button data-mode="best">全部 22</button><button data-mode="model">35B 记录</button><button data-mode="assist">辅助练习</button></nav>
+</div></header>
+<div class="wrap">
+<main>
+<section>
+<div class="stage">
+<video controls playsinline preload="metadata" id="v"></video>
+<audio id="dub" preload="auto"></audio>
+<div class="controls">
+<div><h1 id="title"></h1><div id="summary" class="meta"></div></div>
+<div class="languages" aria-label="选择配音"><button id="cn">中文</button><button id="en">English</button></div>
+</div>
+<div class="controls"><div class="links"><a id="movie" download>下载 MP4</a><a id="sub" download>双语字幕</a><a id="report" target="_blank">Arena 记录 ↗</a></div>
+<small id="position"></small></div>
+<div class="details" id="note"></div>
+</div></section>
+<aside>
+<div class="rail"><b id="railname">精选场次</b><span id="count"></span></div>
+<div class="list" id="list"></div>
+<p id="more">语音框与双语字幕为后期叠加，波形对应中文音轨。海报和练习局按关卡判定，三仙归洞按单轮判定。B2 只展示部分操作。这些片段经过筛选，不能据此推算整体通过率。</p>
+</aside>
+</main>
+<footer><span>Pikadive · 基于 MiniSkydive　 /　场景与任务语音来自 SkyDive-Arena</span><a href="manifest.json" target="_blank">查看数据清单 ↗</a></footer>
+</div>
+<script>
+const clips=__ITEMS__;
+const $=id=>document.getElementById(id),v=$('v'),dub=$('dub');
+let current,mode,subset,eng=false;
+const desc=x=>x.partial?'部分演示':x.live?'35B 单局实录':x.replay?'35B 操作回放':'辅助练习';
+const title=x=>x.title+' · L'+x.level+({12:' · 第 2 轮',14:' · 第 2 段'}[Number(x.number)]||'');
+const span=d=>Math.floor(Math.round(d)/60)+':'+String(Math.round(d)%60).padStart(2,'0');
+const expl=x=>x.number==='14'?'另一场海报 L2。原始记录 872 分，按操作日志重放后，Arena 判为 871 分。':x.live?'由 35B 模型在浏览器中实际操作。使用了补充任务提示，属于单局练习。':x.replay?'按 35B 的历史操作记录在 Arena 中重放，已重新核对判定。':({'B1':'使用语音模板和画面匹配辅助选图。','A2':'根据可见画面规划画线和挡冰，使用脚本执行。','C1':'根据实时语音匹配停令，使用脚本操作打印机。','B2':'静音画面演示。仅按可见提示操作，未通过。','B3':'依据可见画面安排拟音按键。','D1':'结合画面和语音模板执行分拣、换单与派送。','D2':'根据可见的要求卡片和预演排期，辅助执行拖动。','E1':'使用视觉提示进行静音练习，隐藏键位。','E2':'参考表格内容和实时语音完成填表。','E3':'按语音和卡片颜色移动遮罩。','E4':'根据预演画面控制机械臂分拣。'}[x.code]+'这条练习不计入模型独立成绩。');
+function stat(x){
+ const m=x.metrics;
+ if(x.code==='A1')return m.Cups+' 杯 · '+m.Swaps+' 次交换 · 单轮 +'+x.score+' 分';
+ if(x.code==='A2')return m.Fish+' 条鱼 · 零落水 · 零冰击';
+ if(x.code==='C2')return m.Steps+' 步 · '+m.Misses+' 次失误 · 保留搭档改动';
+ if(x.code==='C1')return m.Prints+' 次打印 · '+m.Response+' · 零多印';
+ if(x.code==='B1')return '选对 '+m.Correct+' · 每张 '+m.Exposure;
+ if(x.code==='B2')return '命中 2/3 · 部分演示 · 未通过';
+ if(x.code==='B3')return '拟音命中 13/13 · 无多按或漏按';
+ if(x.code==='D1')return '分拣 12/12 · 派送 4/4';
+ if(x.code==='D2')return '三位艺人全部排定 · 灯光正确';
+ if(x.code==='E1')return '视觉提示命中 19/19 · 隐去键位';
+ if(x.code==='E2')return '填表 6/6 · 预算修订 1/1';
+ if(x.code==='E3')return '遮挡覆盖率 93% · 误遮率 0%';
+ if(x.code==='E4')return '三个物体全部放入正确的箱子';
+ return x.code;
+}
+function sync(){
+ if(!eng)return;
+ if(dub.readyState && Math.abs(v.currentTime-dub.currentTime)>.10)dub.currentTime=v.currentTime;
+ dub.playbackRate=v.playbackRate;
+}
+function playAudio(){
+ if(!eng||v.paused||v.ended)return;
+ sync();dub.play().catch(()=>{if(eng&&!v.paused)language(false);});
+}
+function language(english){
+ eng=english;v.muted=eng;dub.pause();dub.volume=v.volume;
+ $('cn').setAttribute('aria-pressed',String(!eng));$('en').setAttribute('aria-pressed',String(eng));
+ if(eng){sync();playAudio();}
+}
+v.addEventListener('playing',playAudio);
+for(const name of ['pause','waiting','seeking','ended'])v.addEventListener(name,()=>dub.pause());
+v.addEventListener('seeked',()=>{sync();playAudio();});
+v.addEventListener('timeupdate',sync);v.addEventListener('ratechange',sync);
+v.addEventListener('volumechange',()=>{dub.volume=v.volume;if(eng&&!v.muted)language(false);});
+dub.addEventListener('loadedmetadata',sync);
+$('cn').onclick=()=>language(false);$('en').onclick=()=>language(true);
+function choose(x,go=false){
+ current=x;v.pause();dub.pause();v.src=x.filename;v.poster='posters/'+x.tag+'.jpg';dub.src='audio/'+x.tag+'.m4a';
+ $('title').textContent=title(x)+'   ·   '+x.english;
+ $('summary').textContent=stat(x)+(x.code==='A1'?'':'  ·  '+x.score+' 分');
+ $('summary').style.cssText='color:#ffdc63;font-size:14px';
+ $('note').textContent=desc(x)+'　'+expl(x);
+ $('position').textContent=(subset.indexOf(x)+1)+' / '+subset.length;
+ $('movie').href=x.filename;$('sub').href='subtitles/'+x.tag+'.srt';$('report').href='reports/'+x.tag+'.json';
+ Array.from($('list').children).forEach((el,i)=>el.setAttribute('aria-current',String(subset[i]===x)));
+ if(go){v.play().catch(()=>{}); if(eng)playAudio();}
+}
+function tab(value){
+ mode=value;subset=clips.filter(x=>mode==='best'?true:mode==='model'?(x.replay||x.live):(!x.live&&!x.replay));
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.mode)));
+ $('railname').textContent=({best:'全部 13 类任务',model:'35B 成功记录',assist:'辅助练习'})[mode];
+ $('count').textContent=subset.length+' 条   /   '+span(subset.reduce((n,x)=>n+x.duration,0));
+ $('list').innerHTML='';$('list').scrollTop=0;
+ subset.forEach(x=>{
+  const el=document.createElement('button');el.className='item';
+  el.innerHTML='<img src="posters/'+x.tag+'.jpg" alt=""><div><span>'+x.number+'   /   '+x.code+'　·　'+span(x.duration)+'</span><b>'+title(x)+'</b><em class="'+(!x.replay&&!x.live?'aid':'')+'">'+desc(x)+(x.code==='A1'?'　选对':'　'+x.score+' 分')+'</em></div>';
+  el.onclick=()=>choose(x,true);$('list').appendChild(el);
+ });
+ choose(subset.includes(current)?current:subset[0]);
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>tab(b.dataset.mode));
+tab('best');language(false);
+</script></html>

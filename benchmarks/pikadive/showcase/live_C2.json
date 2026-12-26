@@ -1,0 +1,17 @@
+{
+  "end_s": 33.8,
+  "cues": [
+    {"event": "studio_s_bg"},
+    {"event": "studio_s_orbUL"},
+    {"s": 9.1, "zh": "接着把太阳移到左上角。", "en": "Move the sun to the upper left."},
+    {"event": "studio_s_night"},
+    {"s": 15.2, "zh": "改选夜景。", "en": "Switch to the night theme."},
+    {"event": "studio_take"},
+    {"s": 20.2, "zh": "交给搭档编辑。", "en": "The partner takes over."},
+    {"event": "studio_back"},
+    {"event": "studio_s_mount"},
+    {"s": 26.0, "zh": "保留改动，再加上山脉。", "en": "Keep the changes and add a mountain."},
+    {"event": "studio_show"},
+    {"event": "studio_good"}
+  ]
+}

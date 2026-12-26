@@ -1,0 +1,11 @@
+{
+  "end_s": 32.8,
+  "cues": [
+    {"s": 2.8, "zh": "Pikadive Fast 35B 用单帧观察，记住客户订单。", "en": "Pikadive Fast 35B reads single frames and remembers the orders."},
+    {"s": 10.8, "zh": "包裹出现，按符号匹配分拣箱。", "en": "Match each parcel symbol to its sorting bin."},
+    {"s": 15.4, "zh": "四件包裹分拣完成。", "en": "All four parcels are sorted."},
+    {"s": 19.3, "zh": "接下来按客户面孔找回订单。", "en": "Now match each customer to the remembered order."},
+    {"s": 25.9, "zh": "依次交付牛奶、苹果和草莓。", "en": "Deliver the milk, apple and strawberry in order."},
+    {"s": 30.0, "zh": "三位客户的订单全部送达。", "en": "All three customer orders are delivered."}
+  ]
+}

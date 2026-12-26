@@ -1,0 +1,12 @@
+# Linux launch scripts must stay executable across Windows checkouts.
+*.sh text eol=lf
+
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.py text eol=lf
+*.svg text eol=lf
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.pptx binary
+*.pdf binary

@@ -1,0 +1,13 @@
+{
+  "start_s": 3.25,
+  "end_s": 31.55,
+  "cues": [
+    {"s": 3.3, "zh": "右侧俯视图显示位置、颜色和分拣规则。", "en": "The top view shows positions, colors and bin rules."},
+    {"s": 6.5, "zh": "35B 为红块规划抓放到 C。", "en": "35B plans a red block to bin C."},
+    {"s": 10.3, "zh": "工具跟随目标，执行这串按键。", "en": "The tool tracks the target and runs the keys."},
+    {"s": 15.1, "zh": "红圆柱来了，35B 再规划送 C。", "en": "A red cylinder. 35B plans another trip to C."},
+    {"s": 20.3, "zh": "工具跟随抓放，第二件送入 C。", "en": "The tool tracks the move and releases into C."},
+    {"s": 23.8, "zh": "蓝块出现，35B 规划送 A。", "en": "A blue block. 35B plans a move to A."},
+    {"s": 27.6, "zh": "工具跟随蓝块，执行抓放到 A。", "en": "The tool tracks the blue block and places it in A."}
+  ]
+}
