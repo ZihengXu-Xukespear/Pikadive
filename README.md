@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/media/banner.svg" width="100%" alt="Pikadive — a Windows desktop agent that listens while it acts"></p>
+<p align="center"><img src="docs/media/banner.svg" width="100%" alt="Pikadive — A Full-Duplex Desktop Agent with Streaming Speech and Vision"></p>
 
 <p align="center"><a href="https://zihengxu-xukespear.github.io/"><strong>Ziheng Xu</strong></a> · South China University of Technology</p>
 
@@ -10,7 +10,7 @@
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-**Pikadive** lets you talk to a Windows desktop while it is working. Say “wait” before a pending click, point out a different target, or take the mouse back. A Windows companion handles the screen, microphone and input. A Linux server runs speech recognition and one Qwen vision-language model.
+**Pikadive** keeps listening and watching the screen while it acts. Start speaking and it can pause a pending click before transcription finishes. It uses your correction and recent screen history to choose the next action. You can also take the mouse back at any time.
 
 ## Recorded runs
 

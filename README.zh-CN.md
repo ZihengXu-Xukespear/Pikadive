@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/media/banner.svg" width="100%" alt="Pikadive，操作电脑时也能听见你的指令"></p>
+<p align="center"><img src="docs/media/banner.svg" width="100%" alt="Pikadive，支持流式语音与视觉感知的全双工桌面智能体"></p>
 
 <p align="center"><a href="https://zihengxu-xukespear.github.io/"><strong>Ziheng Xu</strong></a> · South China University of Technology</p>
 
@@ -9,7 +9,7 @@
   <a href="README.md">English</a>
 </p>
 
-**Pikadive** 在 Windows 上接收语音、观察屏幕并执行键鼠动作。你可以在它操作途中改口，也可以亲自接管鼠标。Linux 服务器负责语音识别和视觉语言模型推理。
+**Pikadive** 是一款支持流式语音与视觉感知的全双工桌面智能体。它一边执行键鼠操作，一边听你说话、观察屏幕。你一开口，它就可以在语音转写完成前暂停待执行的动作，再结合新指令和近期画面调整下一步。你也可以随时接管鼠标。
 
 ## 先看三次实录
 
