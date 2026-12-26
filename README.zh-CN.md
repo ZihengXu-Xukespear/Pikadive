@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/media/banner.svg" width="100%" alt="Pikadive，操作电脑时也能听见你的指令"></p>
 
+<p align="center"><a href="https://zihengxu-xukespear.github.io/"><strong>Ziheng Xu</strong></a> · South China University of Technology</p>
+
 <p align="center">
   <a href="https://zihengxu-xukespear.github.io/research/pikadive/">项目主页</a> ·
   <a href="#实机启动">实机启动</a> ·
@@ -11,7 +13,7 @@
 
 ## 先看三次实录
 
-| [![画路救企鹅](docs/live/A2.jpg)](https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A2-penguin-L1.mp4) | [![三仙归洞](docs/live/A1.jpg)](https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A1-cups-L1.mp4) | [![就这张](docs/live/B1.jpg)](https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/B1-that-L1.mp4) |
+| [![画路救企鹅](docs/live/A2.gif)](https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A2-penguin-L1.mp4) | [![三仙归洞](docs/live/A1.gif)](https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A1-cups-L1.mp4) | [![就这张](docs/live/B1.gif)](https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/B1-that-L1.mp4) |
 | --- | --- | --- |
 | **画路救企鹅** · 落水一次后重新画桥到家。 | **三仙归洞** · 五轮答对两轮，片中展示其中一轮。 | **就这张！** · 在语音开始时保存画面，连续三次匹配正确。 |
 

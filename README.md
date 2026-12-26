@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/media/banner.svg" width="100%" alt="Pikadive — a Windows desktop agent that listens while it acts"></p>
 
+<p align="center"><a href="https://zihengxu-xukespear.github.io/"><strong>Ziheng Xu</strong></a> · South China University of Technology</p>
+
 <p align="center">
   <a href="https://zihengxu-xukespear.github.io/research/pikadive/">Project page</a> ·
   <a href="#recorded-runs">Demos</a> ·
@@ -16,9 +18,9 @@ These three clips show the Qwen3.6-35B-A3B deployment controlling an isolated br
 
 <table>
 <tr>
-<td width="33%"><a href="https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A2-penguin-L1.mp4"><img src="docs/live/A2.jpg" width="100%" alt="Pikadive draws a path for a penguin"></a><br><b>Draw a Way Home</b><br>Draw a bridge, recover from a fall and reach home.</td>
-<td width="33%"><a href="https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A1-cups-L1.mp4"><img src="docs/live/A1.jpg" width="100%" alt="A hidden ball and three cups"></a><br><b>Where’s the Ball?</b><br>One correct pick from a five-round drill. Two picks were correct overall.</td>
-<td width="33%"><a href="https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/B1-that-L1.mp4"><img src="docs/live/B1.jpg" width="100%" alt="Choose the image shown when speech starts"></a><br><b>That One!</b><br>Save a frame at speech onset and match all three pictures.</td>
+<td width="33%"><a href="https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A2-penguin-L1.mp4"><img src="docs/live/A2.gif" width="100%" alt="Pikadive draws a path for a penguin"></a><br><b>Draw a Way Home</b><br>Draw a bridge, recover from a fall and reach home.</td>
+<td width="33%"><a href="https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/A1-cups-L1.mp4"><img src="docs/live/A1.gif" width="100%" alt="A hidden ball and three cups"></a><br><b>Where’s the Ball?</b><br>One correct pick from a five-round drill. Two picks were correct overall.</td>
+<td width="33%"><a href="https://raw.githubusercontent.com/ZihengXu-Xukespear/Pikadive/main/docs/live/B1-that-L1.mp4"><img src="docs/live/B1.gif" width="100%" alt="Choose the image shown when speech starts"></a><br><b>That One!</b><br>Save a frame at speech onset and match all three pictures.</td>
 </tr>
 </table>
 
